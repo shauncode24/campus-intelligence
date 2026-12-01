@@ -9,7 +9,7 @@
 #   docker run --rm -p 8000:8000 --env-file <your secrets env file> campus-rag
 #
 # Secrets are never copied into the image (see .dockerignore): pass them at run time.
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
